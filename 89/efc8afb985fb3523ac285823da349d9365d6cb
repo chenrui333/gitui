@@ -1,0 +1,24 @@
+Cargo.lock
+  h_9df9c32c3f321d 1094,1096,1531,2434,2436
+asyncgit/Cargo.toml
+  h_9df9c32c3f321d 20
+asyncgit/src/sync/commit_files.rs
+  h_9df9c32c3f321d 115,155
+asyncgit/src/sync/diff.rs
+  h_9df9c32c3f321d 168
+git2-hooks/Cargo.toml
+  h_9df9c32c3f321d 16
+git2-testing/Cargo.toml
+  h_9df9c32c3f321d 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "89efc8afb985fb3523ac285823da349d9365d6cb",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
